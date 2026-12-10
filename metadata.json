@@ -1,0 +1,6 @@
+{
+  "name": "Inventory PDF Builder — Stock Movement Report",
+  "description": "Aplikasi pembuat file PDF Daftar Inventory dari master barang awal dan laporan Stock Movement Report.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
